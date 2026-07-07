@@ -1,4 +1,5 @@
-﻿id_registro,setor,temperatura_c,tempo_ciclo_s,producao_dia,falha
+﻿
+id_registro,setor,temperatura_c,tempo_ciclo_s,producao_dia,falha
 1,Montagem,72.62,41.77,111,0
 2,Usinagem,81.65,34.08,128,0
 3,Usinagem,68.87,39.44,159,0
